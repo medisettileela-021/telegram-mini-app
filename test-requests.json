@@ -1,0 +1,46 @@
+{
+  "auth": {
+    "register": {
+      "method": "POST",
+      "url": "http://localhost:4000/api/auth/register",
+      "body": {
+        "password": "StrongPass123!",
+        "telegramId": 101,
+        "username": "demo"
+      }
+    },
+    "login": {
+      "method": "POST",
+      "url": "http://localhost:4000/api/auth/login",
+      "body": {
+        "password": "StrongPass123!",
+        "telegramId": 101
+      }
+    },
+    "me": {
+      "method": "GET",
+      "url": "http://localhost:4000/api/auth/me",
+      "headers": {
+        "Authorization": "Bearer <token>"
+      }
+    }
+  },
+  "wallet": {
+    "balance": {
+      "method": "GET",
+      "url": "http://localhost:4000/api/wallet/balance",
+      "headers": {
+        "Authorization": "Bearer <token>"
+      }
+    }
+  },
+  "upload": {
+    "single": {
+      "method": "POST",
+      "url": "http://localhost:4000/api/upload",
+      "headers": {
+        "Authorization": "Bearer <token>"
+      }
+    }
+  }
+}

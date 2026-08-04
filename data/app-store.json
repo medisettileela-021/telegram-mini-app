@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "telegramId": 101,
+      "username": "demo",
+      "firstName": "Demo",
+      "lastName": "User",
+      "passwordHash": "$2a$10$drtCndBaFM6ppzNgf.dvpO6pAmfB/sjBmShZpq3qNAhFeHLH2y4Vi",
+      "walletAddress": "TQ76ITTZGSI",
+      "createdAt": "2026-07-30T08:46:44.911Z"
+    }
+  ],
+  "refreshTokens": [
+    {
+      "id": 1,
+      "userId": 1,
+      "token": "eyJhbGciOiJzaGEyNTYiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiIxIiwidHlwZSI6InJlZnJlc2gifQ.ba77362c29ad86d8fc70cb1b397eaf589eb44972db5b78b145efa0ab467043b5",
+      "createdAt": "2026-07-30T08:46:45.012Z"
+    }
+  ]
+}
